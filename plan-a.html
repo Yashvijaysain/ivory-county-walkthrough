@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Ivory County 3 BHK walkthrough</title>
+<meta name="claude:search" content="A 3D virtual walkthrough of the Ivory County Plan A 3 BHK flat, Towers A1 to A5. Play a guided tour from the entrance through the living room, kitchen, bedrooms, toilets and balconies, or walk around freely, jump between rooms and see the whole flat from above. Realistic furnished interior with a small floor plan showing where you are.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f6f1e7;--dim:#c9c0b1;--pan:#26221d;--line:#4b443a;--gold:#d9b98a}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#26221d;color:var(--ink);font:16px/1.45 Figtree,system-ui,sans-serif;overflow:hidden;overscroll-behavior:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}[hidden]{display:none!important}
+#v{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}
+#fade{position:fixed;inset:0;background:#14110e;opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><style>.plan-switch{pointer-events:auto;color:#f6f1e7;font-size:13px;text-decoration:underline;display:inline-block;margin-top:4px}</style></head><body>
+<canvas id="v" aria-label="3D view of the flat"></canvas><div id="fade"></div><div id="shade"></div>
+<style>
+#shade{position:fixed;inset:0;pointer-events:none;background:radial-gradient(60% 42% at 0 100%,#14110eb0,#14110e00),radial-gradient(46% 24% at 0 0,#14110e80,#14110e00)}
+#top{position:fixed;left:max(16px,env(safe-area-inset-left));top:calc(14px + env(safe-area-inset-top,0px));pointer-events:none;text-shadow:0 1px 10px #0009,0 0 3px #0007}
+h1{font:400 clamp(22px,3vw,32px)/1.05 Marcellus,Georgia,serif;margin:0}#top p{margin:4px 0 0;font-size:14px}
+#map{position:fixed;right:max(14px,env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top,0px));width:clamp(112px,17vw,210px);background:#26221de8;border-radius:10px;padding:8px}
+#map svg{display:block;width:100%;cursor:pointer}
+#room{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:calc(132px + env(safe-area-inset-bottom,0px));pointer-events:none;text-shadow:0 1px 12px #000b,0 0 3px #0008}
+#room b{display:block;font:400 clamp(26px,4vw,42px)/1.05 Marcellus,Georgia,serif}#room span{font-size:17px}
+#bar{position:fixed;inset:auto 0 0;background:#26221df2;padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left))}
+#prog{height:4px;background:var(--line);border-radius:2px;margin:0 4px 6px;overflow:hidden}#prog i{display:block;height:100%;width:0;background:var(--gold)}
+#ctl{display:flex;gap:8px;align-items:center}#ctl button{padding:0 16px;border-radius:22px;border:1px solid var(--line);white-space:nowrap;font-weight:500}
+#play{background:var(--gold);color:#241d13;border-color:var(--gold)!important}#ctl button[aria-pressed=true]{background:#f6f1e7;color:#26221d}
+#note{margin-left:auto;font-size:13px;color:var(--dim);text-align:right}
+#chips{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:2px}#chips button{flex:none;padding:0 12px;font-size:15px;color:var(--dim);border-bottom:2px solid transparent}#chips button.on{color:var(--ink);border-color:var(--gold)}
+#joy{position:fixed;right:24px;bottom:calc(140px + env(safe-area-inset-bottom,0px));width:112px;height:112px;border-radius:50%;background:#26221d8c;border:1px solid #f6f1e766;touch-action:none}#joy i{position:absolute;left:34px;top:34px;width:44px;height:44px;border-radius:50%;background:#f6f1e7d9}
+#load{position:fixed;inset:0;background:#26221d;display:grid;place-content:center;text-align:center;padding:24px}#load b{font:400 clamp(30px,6vw,48px)/1.1 Marcellus,Georgia,serif}#load p{color:var(--dim);margin:12px 0}#load div{height:4px;background:var(--line);border-radius:2px;overflow:hidden}#load i{display:block;height:100%;width:4%;background:var(--gold)}
+@media(max-width:640px){#ctl{flex-wrap:wrap}#note{order:9;flex-basis:100%;text-align:center;margin:0}#room{bottom:calc(172px + env(safe-area-inset-bottom,0px))}#joy{bottom:calc(178px + env(safe-area-inset-bottom,0px))}#top{right:140px}#ctl button{flex:1;padding:0 8px;font-size:15px}}
+#cred{display:none;position:fixed;right:48px;bottom:40px;margin:0;font-size:15px;text-shadow:0 0 8px #000c,0 0 2px #000}.film #cred{display:block}.film #bar,.film #map,.film #joy,.film #load{display:none}.film #room{bottom:44px;left:48px}.film #top{left:48px;top:36px}
+</style>
+<header id="top"><h1>Ivory County, 3 BHK</h1><p>Plan A, Towers A1 to A5, 2,034 sq. ft. super area</p><a class="plan-switch" href="index.html">Choose apartment size</a></header>
+<div id="map" title="Tap a room to go there"></div>
+<div id="room" aria-live="polite"><b></b><span></span></div>
+<p id="cred">Illustrative interior. Room sizes from the brochure.</p>
+<div id="joy" hidden><i></i></div>
+<div id="bar"><div id="prog"><i></i></div><div id="ctl"><button id="play">Pause tour</button><button id="walk" aria-pressed="false">Walk around</button><button id="doll" aria-pressed="false">From above</button><span id="note">Furniture, finishes and views are illustrative. Room sizes from the brochure.</span></div><nav id="chips" aria-label="Rooms"></nav></div>
+<div id="load"><b>Opening the flat</b><p>3 bedrooms, 3 toilets, 4 balconies</p><div><i></i></div></div>
+<script src="fps-mouselook.js"></script><script src="three.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js'"></script><script src="atlas.js"></script><script src="scene.js"></script><script src="app.js"></script>
+</body></html>
